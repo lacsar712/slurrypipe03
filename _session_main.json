@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "2d1ecc97-b7ac-41e9-85c7-8263200cfd9a",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--work-document-go-data-bug468-repo\\2d1ecc97-b7ac-41e9-85c7-8263200cfd9a.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "ceff32cf-e36c-4fbf-a13d-6cc3af44e82c",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\work\\document\\go-data\\bug468\\repo\\_claude_main.out.txt"
+}
